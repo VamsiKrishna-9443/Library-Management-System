@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:5050/api/genres/create
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "code": "MYS",
+      "name": "Mystery ",
+      "description": "Mystery related books",
+      "displayOrder": 1,
+      "active": true
+    }
+order: 2000
